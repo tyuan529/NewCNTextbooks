@@ -1,0 +1,11 @@
+.DS_Store
+Thumbs.db
+
+# Local temporary files
+tmp/
+*.tmp
+
+# Large files should be reviewed before committing.
+*.pdf
+*.zip
+*.rar

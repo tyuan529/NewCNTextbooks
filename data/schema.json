@@ -1,0 +1,84 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "OpenCNTextbooks Resource Record",
+  "type": "object",
+  "required": [
+    "id",
+    "stage",
+    "grade",
+    "subject",
+    "volume",
+    "version",
+    "publisher",
+    "official_page_url",
+    "archived_in_repo",
+    "copyright_status",
+    "source_status"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Stable resource identifier, for example primary-math-pep-g1-v1-2024."
+    },
+    "stage": {
+      "type": "string",
+      "enum": ["primary", "junior_secondary"]
+    },
+    "grade": {
+      "type": "string",
+      "description": "Grade level, for example grade_1 or grade_7."
+    },
+    "subject": {
+      "type": "string",
+      "enum": ["mathematics"]
+    },
+    "volume": {
+      "type": "string",
+      "description": "Volume or book label, for example first_volume, second_volume, full_book, or unknown."
+    },
+    "version": {
+      "type": "string",
+      "description": "Textbook version or curriculum edition, for example PEP, Beijing Normal University, Jiangsu Education, or unknown."
+    },
+    "publisher": {
+      "type": "string"
+    },
+    "edition_year": {
+      "type": "string",
+      "description": "Edition or publication year, if known."
+    },
+    "official_page_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "download_url": {
+      "type": "string",
+      "description": "Official download URL if available. Leave empty when only an official page is available."
+    },
+    "archived_in_repo": {
+      "type": "boolean"
+    },
+    "archive_location": {
+      "type": "string",
+      "description": "Path in this repository, GitHub Release URL, or empty if not archived."
+    },
+    "copyright_status": {
+      "type": "string",
+      "enum": [
+        "official_public_link",
+        "open_license",
+        "authorized_archive",
+        "unknown",
+        "do_not_archive"
+      ]
+    },
+    "source_status": {
+      "type": "string",
+      "enum": ["verified", "pending_review", "rejected"]
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}
