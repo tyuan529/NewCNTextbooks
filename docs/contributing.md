@@ -1,6 +1,6 @@
 # 贡献指南
 
-感谢你帮助改进 OpenCNTextbooks。
+感谢你帮助改进 NewCNTextbooks。
 
 项目当前只聚焦小学和初中数学教材。
 

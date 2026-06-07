@@ -1,6 +1,6 @@
-# OpenCNTextbooks
+# NewCNTextbooks
 
-OpenCNTextbooks 是一个面向中文教材的开放资源索引项目。当前版本先聚焦 **小学数学** 和 **初中数学**，目标是帮助国内学生、海外华人家庭、自学者、教师，以及数学教育研究者更方便地找到可靠的教材入口。
+NewCNTextbooks 是一个面向中文教材的开放资源索引项目。当前版本先聚焦 **小学数学** 和 **初中数学**，目标是帮助国内学生、海外华人家庭、自学者、教师，以及数学教育研究者更方便地找到可靠的教材入口。
 
 项目维护者：[tyuan529](https://github.com/tyuan529)
 
@@ -51,7 +51,7 @@ PDF 文件只有在来源可靠、文件大小合适，并且确认允许再分�
 ## 项目结构
 
 ```text
-OpenCNTextbooks/
+NewCNTextbooks/
   data/
     textbooks.csv
     textbooks.json
@@ -77,4 +77,4 @@ OpenCNTextbooks/
 
 ## English Summary
 
-OpenCNTextbooks is a curated index of publicly accessible Chinese mathematics textbook resources. The first stage focuses on primary and junior secondary mathematics. The project prioritizes official source links and does not archive PDF files unless redistribution is clearly permitted.
+NewCNTextbooks is a curated index of publicly accessible Chinese mathematics textbook resources. The first stage focuses on primary and junior secondary mathematics. The project prioritizes official source links and does not archive PDF files unless redistribution is clearly permitted.
